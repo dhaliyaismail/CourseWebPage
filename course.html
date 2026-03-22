@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Udemy</title>
+    <style>
+        body{
+    margin:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar{
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.carousel-item img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.carousel{
+    width: 90%;
+    margin: 20px auto;
+}
+
+.aboutus-section {
+    max-width: 900px;   
+    margin: 50px auto;  
+    padding: 30px;     
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.aboutus-section h2 {
+    text-align: center; 
+    margin-bottom: 20px;
+    font-size: 32px;
+    color: #333;
+}
+
+.aboutus-text{
+    color: #555;
+    font-size: 16px;
+}
+
+h2{
+    margin-top: 40px;
+    font-size: 30px;
+    text-align: center;
+    color: #333;
+}
+
+#accordionExample{
+    width: 70%;
+    margin: 30px auto;
+}
+
+.accordion-button{
+    font-weight: 500;
+}
+
+footer{
+    margin-top: 50px;
+    padding: 15px;
+    text-align: center;
+    background-color: #212529;
+    color: white;
+}
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="course.html">Home</a>
+        </li>
+ 
+        <div class="btn-group">
+  <a class="btn " href="courses.html" role="button">Courses</a>
+  <button type="button" class="btn  dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false">
+    <span class="visually-hidden">Toggle Dropdown</span>
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="angular.html">Angular</a></li>
+    <li><a class="dropdown-item" href="bs.html">BootStrap</a></li>              
+    <li><a class="dropdown-item" href="csharp.html">C#</a></li>
+    <li><a class="dropdown-item" href="c.html">C</a></li>
+    <li><a class="dropdown-item" href="cpp.html">Cpp</a></li>
+    <li><a class="dropdown-item" href="dbms.html">DBMS</a></li>
+    <li><a class="dropdown-item" href="java.html">Java</a></li>
+    <li><a class="dropdown-item" href="php.html">PHP</a></li>
+    <li><a class="dropdown-item" href="python.html">Python</a></li>            
+  </ul>
+</div>
+<li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="contact.html">Contact Us</a>
+        </li>
+      </ul>
+      
+    </div>
+  </div>
+</nav>
+
+<div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="asset/clg1.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="asset/clg2.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="asset/clg3.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<div class="aboutus-section">
+    <h2>About Us</h2>
+    <p class="aboutus-text">
+        Welcome to Udemy. Our platform provides students a variety of courses 
+        that help them grow their knowledge and skills. Our courses are designed 
+        to make learning simple, interesting, and efficient. We provide resources 
+        to support students in achieving their academic and career goals. 
+        Our platform is the perfect place to learn something new or deepen your 
+        understanding in a specific area.
+    </p>
+</div>
+<br>
+
+<h2><center>FAQ's</center></h2>
+<div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        What is Udemy?
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        Udemy's mission is to create new possibilities for people and organizations everywhere. 
+        Our global marketplace features an extensive, multi-language library, which includes 
+        thousands of courses taught by real-world experts. You can take courses across a wide 
+        range of categories, some of which include: business & entrepreneurship, programming, 
+        academics, the arts, health & fitness, language, music, and more!
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        What do Udemy courses include?
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        The foundation of each Udemy course is its lectures, which can include videos, slides, 
+        and text. Each Udemy course is created, owned, and managed by the instructor(s). In 
+        addition, instructors can add resources and various types of practice activities, as a way 
+        to enhance the learning experience of students. 
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        Do I receive anything after I complete a course? Is Udemy an accredited institution? 
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        Every approved, paid course features a certificate of completion to document your 
+        accomplishment. While Udemy is not an accredited institution, we offer skills-based 
+        courses taught by real-world experts in their field. 
+      </div>
+    </div>
+  </div>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<footer>
+  &copy; 2026 Dhaliya Ismail. All rights reserved.
+</footer>
+  </body>
+</html>
